@@ -1,0 +1,414 @@
+[{
+  "_id": {
+    "$oid": "6866d52afb04b596532378fa"
+  },
+  "name": "Ice cream scoops",
+  "price": 10,
+  "picture": "prod/גלידות-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "ice-cream",
+  "createdAt": {
+    "$date": "2025-07-03T19:08:26.263Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-15T20:13:05.052Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d542fb04b596532378fd"
+  },
+  "name": "Soft serve",
+  "price": 15,
+  "picture": "prod/גלידה-אמריקאית-משובחת-1024x1024 (1).jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "ice-cream",
+  "createdAt": {
+    "$date": "2025-07-03T19:08:50.348Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:08:50.348Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d54efb04b59653237900"
+  },
+  "name": "Frozen yogurt",
+  "price": 20,
+  "picture": "prod/פרוזן-יוגורט-1024x1024 (1).jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "frozen",
+  "createdAt": {
+    "$date": "2025-07-03T19:09:02.433Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:09:02.433Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d55bfb04b59653237903"
+  },
+  "name": " Yogurt",
+  "price": 25,
+  "picture": "prod/יוגורט-טבעי-1024x1024.jpg",
+  "isExist": false,
+  "isDairy": true,
+  "typeOfProduct": "bio",
+  "createdAt": {
+    "$date": "2025-07-03T19:09:15.573Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T09:48:46.796Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d56bfb04b59653237906"
+  },
+  "name": "Milkshakes",
+  "price": 26,
+  "picture": "prod/מילקשייקים-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "shake",
+  "createdAt": {
+    "$date": "2025-07-03T19:09:31.830Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:09:31.830Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d578fb04b59653237909"
+  },
+  "name": "Fruit shake",
+  "price": 26,
+  "picture": "prod/שייק-פירות-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "shake",
+  "createdAt": {
+    "$date": "2025-07-03T19:09:44.355Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:09:44.355Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d586fb04b5965323790c"
+  },
+  "name": "Cold coffee",
+  "price": 15,
+  "picture": "prod/קפה-קר-בינוני-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "ice-coffy",
+  "createdAt": {
+    "$date": "2025-07-03T19:09:58.438Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:09:58.438Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d595fb04b5965323790f"
+  },
+  "name": "Signature iced coffee",
+  "price": 15,
+  "picture": "prod/אייס-קצפת-בינוני-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "ice-coffy",
+  "createdAt": {
+    "$date": "2025-07-03T19:10:13.921Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:10:13.921Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d5a1fb04b59653237912"
+  },
+  "name": "Pecan iced coffee",
+  "price": 15,
+  "picture": "prod/גרניטה-פקאן-בינוני-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "ice-coffy",
+  "createdAt": {
+    "$date": "2025-07-03T19:10:25.515Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:10:25.515Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d5b7fb04b59653237918"
+  },
+  "name": "Cappuccino & Whipped cream",
+  "price": 15,
+  "picture": "prod/שוקוצ׳ינו-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:10:47.504Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:10:47.504Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d5c2fb04b5965323791b"
+  },
+  "name": "Cappuccino ",
+  "price": 14,
+  "picture": "prod/הפוך-קטן-זכוכית-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:10:58.817Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:10:58.817Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d5cefb04b5965323791e"
+  },
+  "name": "Affogato",
+  "price": 12,
+  "picture": "prod/אפוגטו-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": false,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:11:10.921Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-16T09:49:00.308Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d5dafb04b59653237921"
+  },
+  "name": "Salep",
+  "price": 12,
+  "picture": "prod/סחלב-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:11:22.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:11:22.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d5e4fb04b59653237924"
+  },
+  "name": "Hot chocolate",
+  "price": 12,
+  "picture": "prod/שוקו-חם-עם-מקופלת-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:11:32.436Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:11:32.436Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d5effb04b59653237927"
+  },
+  "name": "Instant coffee",
+  "price": 12,
+  "picture": "prod/נס-על-חלב-קטן-זכוכית-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:11:43.515Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:11:43.515Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d5fbfb04b5965323792a"
+  },
+  "name": "Hot cider",
+  "price": 12,
+  "picture": "prod/סיידר-חם-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:11:55.903Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:11:55.903Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d609fb04b5965323792d"
+  },
+  "name": "Flavored tea ",
+  "price": 12,
+  "picture": "prod/תה-בטעמים-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:12:09.397Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:12:09.397Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d613fb04b59653237930"
+  },
+  "name": "Espresso",
+  "price": 12,
+  "picture": "prod/אספרסו-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:12:19.341Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:12:19.341Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d61efb04b59653237933"
+  },
+  "name": "Americano",
+  "price": 12,
+  "picture": "prod/אמריקנו-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:12:30.076Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:12:30.076Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d678fb04b59653237939"
+  },
+  "name": "Hot chocolate & Whipped cream",
+  "price": 12,
+  "picture": "prod/שוקוצ׳ינו-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "hot-drinks",
+  "createdAt": {
+    "$date": "2025-07-03T19:14:00.745Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:14:00.745Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866d6bcfb04b5965323793c"
+  },
+  "name": "Cappuccino iced coffee",
+  "price": 15,
+  "picture": "prod/אייס-קפוצ׳ינו-בינוני-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "ice-coffy",
+  "createdAt": {
+    "$date": "2025-07-03T19:15:08.415Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T19:15:08.415Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6866eb39886630834980e447"
+  },
+  "name": "Belgian waffle",
+  "price": 28,
+  "picture": "prod/וופל-בלגי-1024x1024 (1).jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "vafel-belgi",
+  "createdAt": {
+    "$date": "2025-07-03T20:42:33.413Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-03T20:42:33.413Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6876b798f6ffb6cc13df06bf"
+  },
+  "name": "French crepes",
+  "price": 25,
+  "picture": "prod/קרפ-צרפתי-1024x1024.jpg",
+  "isExist": true,
+  "isDairy": true,
+  "typeOfProduct": "krep",
+  "createdAt": {
+    "$date": "2025-07-15T20:18:32.607Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-15T20:18:32.607Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,38 @@
+[{
+  "_id": {
+    "$oid": "68789acd789d76e57f74c3a3"
+  },
+  "userName": "abcd",
+  "password": "$2b$10$T/JZLvDs0YG4FDqEYqkr2ubXscfxsuSFSqqhcfsH7av.Gt80bY1E6",
+  "name": "gad",
+  "email": "d0533119878@gmail.com",
+  "phone": "0556766331",
+  "roles": "admin",
+  "active": true,
+  "createdAt": {
+    "$date": "2025-07-17T06:40:13.244Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-17T06:40:13.244Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68789b2b789d76e57f74c3b5"
+  },
+  "userName": "yisca",
+  "password": "$2b$10$TObpzsaldbuCRPmSeiZp1O8ua4CBM7NsL1ZtfEqhYLIEFMM2EbMqq",
+  "name": "yisca",
+  "email": "",
+  "phone": "",
+  "roles": "user",
+  "active": true,
+  "createdAt": {
+    "$date": "2025-07-17T06:41:47.871Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-17T06:41:47.871Z"
+  },
+  "__v": 0
+}]
